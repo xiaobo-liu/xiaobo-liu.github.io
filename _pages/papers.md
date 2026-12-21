@@ -54,6 +54,24 @@ nav_order: 1
 <font size="5">Matrix Functions</font>
 
 <ul class="pub-list">
+
+  <li>
+    <a href="https://arxiv.org/abs/2612.30958">Computing the action of matrix functions</a> (with K. Bergermann, M. Fasi, S. Gaudreault, K. Lund, S. Pozza, and M. Schweitzer). ArXiv:2612.30958 [math.NA], December 2026.
+    <details class="bib-details">
+      <summary>[BibTeX]</summary>
+      <div class="bib-box">
+<pre><code>@techreport{bfgl26,
+  author = "Kai Bergermann and Massimiliano Fasi and Stéphane Gaudreault and Xiaobo Liu and Kathryn Lund and Stefano Pozza and Marcel Schweitzer",
+  title = "Computing the action of matrix functions",
+  month = dec,
+  year = 2026,
+  type = "{ArXiv}:2612.30958 [math.{NA}]",
+  url = "https://arxiv.org/abs/2612.30958"
+}</code></pre>
+      </div>
+    </details>
+  </li>
+
   <li>
     <a href="https://arxiv.org/abs/2607.17819">Field-of-values analysis of augmented Krylov methods for matrix \(\varphi\)-function actions</a> (with M. Schweitzer). ArXiv:2607.17819 [math.NA], July 2026.
     <details class="bib-details">
@@ -193,7 +211,7 @@ nav_order: 1
   </li>
 
   <li>
-    <a href="https://arxiv.org/abs/2510.02126">Mixed-precision iterative refinement for low-rank Lyapunov equations</a> (with P. Benner). ArXiv:2510.02126 [math.NA], October 2025. revised May 2026.
+    <a href="https://arxiv.org/abs/2510.02126">Mixed-precision iterative refinement for low-rank Lyapunov equations</a> (with P. Benner). ArXiv:2510.02126 [math.NA], October 2025. revised October 2026.
     <details class="bib-details">
       <summary>[BibTeX]</summary>
       <div class="bib-box">
@@ -201,28 +219,29 @@ nav_order: 1
   author = "Peter Benner and Xiaobo Liu",
   title = "Mixed-precision iterative refinement for low-rank {Lyapunov} equations",
   month = oct,
-  year = 2025,
+  year = 2026,
   type = "{ArXiv}:2510.02126 [math.{NA}]",
   url = "https://arxiv.org/abs/2510.02126",
-  note = "revised May 2026"
+  note = "revised October 2026"
 }</code></pre>
       </div>
     </details>
   </li>
 
   <li>
-    <a href="https://arxiv.org/abs/2503.03456">Mixed-precision algorithms for solving the Sylvester matrix equation</a> (with A. Dmytryshyn, M. Fasi, and N. J. Higham). ArXiv:2503.03456 [math.NA], March 2025; revised March 2026. To appear in SIAM J. Sci. Comput.
+    <a href="https://epubs.siam.org/doi/10.1137/25M1739200">Mixed-precision algorithms for solving the Sylvester matrix equation</a> (with A. Dmytryshyn, M. Fasi, and N. J. Higham). SIAM J. Sci. Comput., 48(6):A3320-A3344, 2026.
     <details class="bib-details">
       <summary>[BibTeX]</summary>
       <div class="bib-box">
-<pre><code>@techreport{dfhl25,
+<pre><code>@article{dfhl26,
   author = "Andrii Dmytryshyn and Massimiliano Fasi and Nicholas J. Higham and Xiaobo Liu",
   title = "Mixed-precision algorithms for solving the {Sylvester} matrix equation",
-  month = mar,
-  year = 2025,
-  type = "{ArXiv}:2503.03456 [math.{NA}]",
-  url = "https://arxiv.org/abs/2503.03456",
-  note = "revised March 2026. To appear in SIAM J. Sci. Comput."
+  journal = "SIAM J. Sci. Comput.",
+  volume = 48,
+  number = 6,
+  pages = "A3320-A3344",
+  year = 2026,
+  doi = "10.1137/25M1739200"
 }</code></pre>
       </div>
     </details>
@@ -313,18 +332,18 @@ nav_order: 1
 
 <ul class="pub-list">
   <li>
-    <a href="https://arxiv.org/abs/2407.12208">Computing k-means in mixed precision</a> (with E. Carson and X. Chen). ArXiv:2407.12208 [math.NA], July 2024; revised October 2026. To appear in SIAM J. Sci. Comput.
+    <a href="https://arxiv.org/abs/2407.12208">Mixed-precision Lloyd's algorithm for k-means clustering</a> (with E. Carson and X. Chen). ArXiv:2407.12208 [math.NA], July 2024; revised November 2026. To appear in SIAM J. Sci. Comput.
     <details class="bib-details">
       <summary>[BibTeX]</summary>
       <div class="bib-box">
-<pre><code>@techreport{ccl24,
+<pre><code>@techreport{ccl26,
   author = "Erin Carson and Xinye Chen and Xiaobo Liu",
-  title = "Computing k-means in mixed precision",
-  month = jul,
-  year = 2024,
+  title = "Mixed-precision {Lloyd}'s algorithm for k-means clustering",
+  month = nov,
+  year = 2026,
   type = "{ArXiv}:2407.12208 [math.{NA}]",
   url = "https://arxiv.org/abs/2407.12208",
-  note = "revised October 2026. To appear in SIAM J. Sci. Comput."
+  note = "revised November 2026. To appear in SIAM J. Sci. Comput."
 }</code></pre>
       </div>
     </details>

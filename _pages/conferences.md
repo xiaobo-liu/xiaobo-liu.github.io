@@ -11,6 +11,7 @@ nav_order: 3
 
 <ul>
     <li><a href="https://www.crm.cat/shaping-the-future-of-numerical-linear-algebra-in-europe-3/">Workshop on Shaping the future of Numerical Linear Algebra in Europe</a>. Centre de Recerca Matemàtica, Bellaterra, Spain, January 18-22, 2027.</li>
+    <li><a href="https://www.siam.org/conferences-events/siam-conferences/la27/">SIAM Conference on Applied Linear Algebra</a> (LA27). Long Beach, California, USA, May 24-28, 2027.</li>
     <li><a href="https://numericalconference.org/">31st Biennial Numerical Analysis Conference</a>. University of Strathclyde, Glasgow, UK, June 22-25, 2027.</li> 
     <li><a href="https://www.birs.ca/events/2027/5-day-workshops/27w5719">The f(A)bulous Workshop on Matrix Functions and Exponential Integrators</a>. Banff International Research Station for Mathematical Innovation and Discovery (BIRS), Alberta, Canada, October 3-8, 2027.</li>
 </ul>
